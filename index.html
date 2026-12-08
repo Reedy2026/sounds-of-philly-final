@@ -4,6 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sounds of Philadelphia Final Project - Joey Reedy</title>
+	<link rel="icon" href="favicon.ico">
   <style>
     /* Reset & Smooth Scrolling */
     * {
@@ -52,7 +53,7 @@
     nav a {
       color: #e0e6ed;
       text-decoration: none;
-      font-size: 0.95rem;
+      font-size: 1.1rem;
       transition: color 0.2s;
     }
 
@@ -72,7 +73,7 @@
       /* Offsets scroll position so sticky header doesn't cover headings */
       scroll-margin-top: 3.5rem;
     }
-	  #home img {
+	  .container img {
 		  height: auto;
 		  max-width: 800px;
 	  }
@@ -103,35 +104,26 @@
 
     p {
       margin-bottom: 1.5rem;
-      color: #555;
+      color: #000;
+		font-size: 1.1rem;
     }
 
-    /* Call-to-Action Button */
-    .btn {
-      display: inline-block;
-      padding: 0.75rem 1.5rem;
-      background-color: #1c282f;
-      color: #fff;
-      text-decoration: none;
-      border-radius: 6px;
-      font-weight: 500;
-    }
 
-    .btn:hover {
-      background-color: #334652;
-    }
 
     /* Simple Footer */
     footer {
       background-color: #1c282f;
-      color: #aaa;
       text-align: center;
       padding: 1.5rem;
       font-size: 0.875rem;
     }
+	  footer p {color: #fff;}
 
     /* Responsive Mobile Layout */
     @media (max-width: 600px) {
+		header {
+    padding: 1rem;
+}
       nav {
         flex-direction: column;
         gap: 0.75rem;
@@ -142,6 +134,14 @@
         flex-wrap: wrap;
         justify-content: center;
       }
+		
+		nav a {
+      font-size: 0.95rem;
+    }
+		
+	    .container, .container img, iframe {
+      max-width: 100%;
+    }
 
       h1 {
         font-size: 2rem;
@@ -158,9 +158,9 @@
       <ul>
         <li><a href="#home">Intro</a></li>
         <li><a href="#music">Music</a></li>
-        <li><a href="#course">Course Connections</a></li>
+        <li><a href="#course">Connections</a></li>
         <li><a href="#conclusion">Conclusion</a></li>
-		  <li><a href="#citations">Works Cited</a></li>
+		  <li><a href="#citations">Citations</a></li>
       </ul>
     </nav>
   </header>
@@ -172,9 +172,9 @@
         <h1>Intro</h1>
 		  <p>Today, I submit that the duo, Hall and Oates deserve a place in our imaginary museum.</p>
 		  <p><img alt="black and white close up photo of the music duo Daryl Hall and John Oates" src="https://miro.medium.com/v2/1*vLhc4LAre0IV2VANx1Ujfg.jpeg"></p>
-		  <p>Daryl Hall and John Oates first met backstage in 1967 at Philadelphia’s Adelphi Ballroom club, where they appeared separately in a show for local musicians. At the time, Hall, a skinny white guy with strawberry blond hair, was the lead singer of The Temptones, an all-white R&amp;B group that had scored a local hit with their song, “Girl, I Love You.” Oates was a guitarist who played at local coffee shops.</p>
-<p>After their initial meeting, John Oates kept seeing Daryl Hall on Temple University’s campus where they were both students. Eventually Oates also joined the Temptones but, after a few years, they decided to team up as a songwriting and performing duo. During their career, the duo had sixteen Top 10 songs and twenty-nine Top 40 songs on the Billboard Hot 100.</p> 
-<p>Hall and Oates deserve a place in our imaginary museum for a few reasons. First, they met right here in Philly, and both attended our school. Second, they recorded several songs about Philadelphia, including "Fall in Philadelphia", "Philly Forget Me Not", "All the Way from Philadelphia", and a cover of "Philadelphia Freedom". And, lastly and most importantly, the soul duo is a great example of many topics that we covered in class this semester including confronting stereotypes, music and identity, gentrification and cultural appropriation.</p>
+		  <p>Daryl Hall and John Oates first met backstage in 1967 at Philadelphia’s Adelphi Ballroom club, where they appeared separately in a show for local musicians. At the time, Hall, a skinny white guy with strawberry blond hair, was the lead singer of The Temptones, an all-white R&amp;B group that had scored a local hit with their song, “<a href="https://youtu.be/1h4aA5-qojM?si=KRyLnMRUVWGhFONY" target="_blank">Girl, I Love You.</a>” Oates was a guitarist who played at local coffee shops.</p>
+<p>After their initial meeting, John Oates kept seeing Daryl Hall on <a href="https://temple-news.com/hall-meets-oates-makes-music-history/" target="_blank">Temple University’s campus</a> where they were both students. Eventually Oates also joined the Temptones but, after a few years, they decided to team up as a songwriting and performing duo. During their career, the duo had sixteen Top 10 songs and twenty-nine Top 40 songs on the Billboard Hot 100.</p> 
+<p>Hall and Oates deserve a place in our imaginary museum for a few reasons. First, they met right here in Philly, and both attended our school. Second, they recorded several songs about Philadelphia, including "<a href="https://youtu.be/Fa4e3DIP0TE?si=OuJMynUv9bKDSkSz" target="_blank">Fall in Philadelphia</a>", "Philly Forget Me Not", "All the Way from Philadelphia", and a cover of "Philadelphia Freedom". And, lastly and most importantly, the soul duo is a great example of many topics that we covered in class this semester including confronting stereotypes, <a href="https://sk.sagepub.com/book/edvol/questions-of-cultural-identity/chpt/music-identity#_" target="_blank">music and identity</a>, gentrification and cultural appropriation.</p>
       </div>
     </section>
 
@@ -182,49 +182,57 @@
       <div class="container">
         <h2>Music</h2>
         <p>Hall and Oates’ first Top 10 Hit “Sara Smile” from 1975 is a great example of their use of soul. The song featured their classic harmonies, understated grooves, and a bluesy bass guitar line. The best evidence that black artists respected the song, was that it was later sampled in hip-hop tracks like Krayzie Bone's “Smokin' Buddah”.</p>
-<p><iframe width="560" height="315" src="https://www.youtube.com/embed/54Xccal5bYE?si=jndM-hsewa_vGQl_" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></p>
-
+<p><iframe title="vimeo-player" src="https://player.vimeo.com/video/349156654?h=4599b68b34" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe></p>
+		  <p>Their 1982 #1 hit, “I Can't Go for That (No Can Do)” was the first single to appeal to both white and black audiences, reaching #1 on the 1982 R&amp;B Charts as well as the Pop charts. In fact, according to a 2019 article in <a href="https://onstagemagazine.com/daryl-hall-oates-john/" target="_blank">On Stage Magazine</a>, Daryl Hall said that Michael Jackson admitted to lifting the bass line for “<a href="https://youtu.be/Zi_XLOBDo_Y?si=eQ-2ON21Ke4u9_bb" target="_blank">Billie Jean</a>” from this song.</p>
+<p><iframe title="vimeo-player" src="https://player.vimeo.com/video/646758601?h=64f801dc49" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe></p>
       </div>
     </section>
 
     <section id="course">
       <div class="container">
-        <h2>Services</h2>
-        <p>Add cards, images, or feature lists inside this container to showcase what you offer.</p>
+        <h2>Course Connections</h2>
+        <p>The fact that Daryl Hall, a white man of German descent, and John Oates, whose parents were a combination of Spanish, Italian, and Portuguese, both gravitated towards soul music that was popular among black musicians reminded me of one of our first readings from Claud Steele’s book Whistling Vivaldi. In that reading, Steele explained that he first became aware of his own race when he was prohibited from using a swimming pool on a hot day just because he was black. Since human beings judge one another according to preconceptions like this, it’s no surprise that this duo’s appearance surprised listeners. Noah McGee, a black journalist for The Root said that when he heard “I Can’t Go for That” he thought the song was by “<a href="https://www.theroot.com/songs-we-mistakenly-thought-black-people-sang" target="_blank">a group full of Black men</a>” just based on their sound. His assumption was broken once he saw the music video.</p>
+		<p>Another lesson that Hall and Oates music reminded me of was in Week 2 when we talked about whether your identity influences what kind of music you listen to; or if music shapes your identity. Daryl Hall was born and raised in Pottstown, Pennsylvania, which is about 40 miles away from Philadelphia. During his time at Temple, Hall became friends with the musical group The Temptations as they rose to stardom from the streets of Philadelphia. Hall joined them on the road acting as an informal assistant and, as a result, Hall said that their music was a huge influence on him. So, it was kind of the music scene in Philadelphia that shaped Hall’s own identity as a performer.</p>
+		<p><img src="https://static.wixstatic.com/media/0fae53_19f68a9d2256485188e93adfb5f1a14a~mv2.jpg/v1/fill/w_925,h_643,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/0fae53_19f68a9d2256485188e93adfb5f1a14a~mv2.jpg">
+		  <br><em>Daryl Hall (second from left) and John Oates (center) with members of The Temptones and their idols, The Temptations.</em></p>
+		  <p>And finally, a third course reading that Hall and Oates reminded me of was Wesley Morris’ article “Why is Everyone Always Stealing Black Music”. In that article, Morris reveals that he struggles with the phrase “blue-eyed soul” because the singers who do it well (such as Hall and Oates) don’t perform their music in a way that is insulting to the Black community, but the fact remains that they often have more commercial success than their black peers because of their whiteness. So, even though Hall and Oates embrace black culture, the people who created that culture remain disadvantaged.</p> 
+<p>This issue was explained really well by TV host Bevy Smith who interviewed John Oates on her Sirus XM show <a href="https://www.youtube.com/watch?v=M7QiWvNaPso" target="_blank">Bevelations in 2022</a>. In the interview, Smith (a black woman from Harlem) said, “There's such an issue right now where R&amp;B is not as popular and, if it is popular, it's white artists that are doing it and who are receiving the accolades and also the money.” But then she goes on to say, “we felt like you guys (Hall and Oates) were a part of our culture and our community and you were never looked upon as people that were appropriating the music.” With these two statements, Smith makes it clear that, while Hall and Oates are well intentioned, part of the community, and create good music, the fact remains that white soul musicians typically receive more attention and money than their black peers.</p>
+
       </div>
     </section>
 
     <section id="conclusion">
       <div class="container">
-        <h2>Contact</h2>
-        <p>Reach out at <strong>hello@example.com</strong> or embed a contact form right here.</p>
+        <h2>Analysis/Conclusion</h2>
+        <p>Considering all these different perspectives, my research suggests the iconic music of Hall and Oates was a product of Philadelphia and its musical culture and should therefore be included in a museum of Philadelphia music.</p>
+<p>In an old TV clip shown during the VH1 Classic mini-documentary "Daryl Hall: Soul Man", a host asked Hall whether there’s a difference in white and black music. Hall responded that, “In Philadelphia, there's very little difference,” Hall replied. “All the music in Philadelphia is black music, and it's made by black and white together, a very integrated thing.”</p>
+		  <p><iframe title="vimeo-player" src="https://player.vimeo.com/video/269363094?h=bbfa3401d9" width="640" height="360" frameborder="0" referrerpolicy="strict-origin-when-cross-origin" allow="autoplay; fullscreen; picture-in-picture; clipboard-write; encrypted-media; web-share"   allowfullscreen></iframe></p>
       </div>
     </section>
 	  
     <section id="citations">
       <div class="container">
         <h2>Works Cited</h2>
-        <p>McGee, N. (2023, May 17). <em>Songs we mistakenly thought  black people sang</em>. The Root. <a href="https://www.theroot.com/songs-we-mistakenly-thought-black-people-sang">https://www.theroot.com/songs-we-mistakenly-thought-black-people-sang</a></p>
+        <p>McGee, N. (2023, May 17). <em>Songs we mistakenly thought  black people sang</em>. The Root. <a href="https://www.theroot.com/songs-we-mistakenly-thought-black-people-sang" target="_blank">https://www.theroot.com/songs-we-mistakenly-thought-black-people-sang</a></p>
 		  
-        <p>Morris, W. (2019, August 14). <em>Why is everyone always stealing black music?</em> The New York Times. <a href="https://www.nytimes.com/interactive/2019/08/14/magazine/music-black-culture-appropriation.html">https://www.nytimes.com/interactive/2019/08/14/magazine/music-black-culture-appropriation.html</a></p>
+        <p>Morris, W. (2019, August 14). <em>Why is everyone always stealing black music?</em> The New York Times. <a href="https://www.nytimes.com/interactive/2019/08/14/magazine/music-black-culture-appropriation.html" target="_blank">https://www.nytimes.com/interactive/2019/08/14/magazine/music-black-culture-appropriation.html</a></p>
 		  
-        <p>Richard, A. (2020, April 6). <em>Why Hall &amp; Oates matter</em>.  Soul Country. <a href="https://www.soulcountry.net/post/why-hall-oates-matter">https://www.soulcountry.net/post/why-hall-oates-matter</a></p>
+        <p>Richard, A. (2020, April 6). <em>Why Hall &amp; Oates matter</em>.  Soul Country. <a href="https://www.soulcountry.net/post/why-hall-oates-matter" target="_blank">https://www.soulcountry.net/post/why-hall-oates-matter</a></p>
 		  
-        <p>Smith, B. (2022, March 14). <em>John Oates on the popularity  of Hall and Oates in the Black community</em>. Radio Andy on YouTube. <a href="https://www.youtube.com/watch?v=M7QiWvNaPso">https://www.youtube.com/watch?v=M7QiWvNaPso</a></p>
+        <p>Smith, B. (2022, March 14). <em>John Oates on the popularity  of Hall and Oates in the Black community</em>. Radio Andy on YouTube. <a href="https://www.youtube.com/watch?v=M7QiWvNaPso" target="_blank">https://www.youtube.com/watch?v=M7QiWvNaPso</a></p>
 		  
-        <p>Staff, N. (2018, March 29). <em>Hometown Heroes Hall &amp;  Oates give Philadelphia Shout Out in new song</em>. NBC10 Philadelphia. <a href="https://www.nbcphiladelphia.com/news/local/hometown-heroes-hall-oates-give-philadelphia-shout-out-in-new-song/47023">https://www.nbcphiladelphia.com/news/local/hometown-heroes-hall-oates-give-philadelphia-shout-out-in-new-song/47023</a></p>
+        <p>Staff, N. (2018, March 29). <em>Hometown Heroes Hall &amp;  Oates give Philadelphia Shout Out in new song</em>. NBC10 Philadelphia. <a href="https://www.nbcphiladelphia.com/news/local/hometown-heroes-hall-oates-give-philadelphia-shout-out-in-new-song/47023" target="_blank">https://www.nbcphiladelphia.com/news/local/hometown-heroes-hall-oates-give-philadelphia-shout-out-in-new-song/47023</a></p>
 		  
          <p>Steele, C. M. (2010). <em>Whistling Vivaldi: And other clues  to how stereotypes affect us</em>. W. W. Norton &amp; Company.</p>
         
-		 <p>Tyler, A. (2016, December 29). <em>Backstory: I Can&rsquo;t Go For  That – Hall &amp; Oates (1982)</em>. Onstage Magazine.com. <a href="https://onstagemagazine.com/daryl-hall-oates-john/">https://onstagemagazine.com/daryl-hall-oates-john</a></p>
+		 <p>Tyler, A. (2016, December 29). <em>Backstory: I Can&rsquo;t Go For  That – Hall &amp; Oates (1982)</em>. Onstage Magazine.com. <a href="https://onstagemagazine.com/daryl-hall-oates-john/" target="_blank">https://onstagemagazine.com/daryl-hall-oates-john</a></p>
 </div>
     </section>
   </main>
 
   <footer>
-    <p>&copy; 2026 BrandName. All rights reserved.</p>
+    <p>&copy; 2026 Joey Reedy. Sounds of Philadelphia Final Project.</p>
   </footer>
 
 </body>
 </html>
-
